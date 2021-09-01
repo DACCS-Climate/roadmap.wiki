@@ -102,3 +102,4 @@ These are the very vague steps that I think are required to build a provenance t
 - [RDFLib](https://github.com/RDFLib/rdflib)
 - [prov](https://github.com/trungdong/prov)
 - [OntoSpy](https://github.com/lambdamusic/Ontospy)
+- [OWLReady2](https://owlready2.readthedocs.io/en/v0.32/)
