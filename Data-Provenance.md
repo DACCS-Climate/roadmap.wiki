@@ -54,7 +54,18 @@ Although data provenance is not a new concept and is potentially very valuable t
 
 Due to the special expertise and time required, it's unlikely that an individual scientist would invest time and energy recording provenance information from scratch. To become mainstream, provenance tracking has to be developed by specialists, and then turned on/off with a switch. That doesn't mean provenance should be hard-coded into library code however, as different users using the same software are likely to assign different meanings to the same operations. My guess is that libraries should have hooks to which thematic provenance libraries can attach. So for example, biologists and physicists using numpy could connect different provenance semantics to the same operations. 
 
-## Librairies to manipulate graphs
-- rdflib
-- ontospy
-- prov
+## Roadmap
+
+These are the very vague steps that I think are required to build a provenance tracking mechanism. 
+
+- Create hooks within xarray that provide enough context information to build a provenance graph (function name, value of parameters)
+- Write generic provenance templates that apply to most statements, e.g. such function from such library was called at that time with such parameters. 
+- Write custom provenance template overriding the generic provenance template. 
+- Build template matching system, so that calling a function triggers the provenance hook, with fetches the most appropriate provenance template and fills it. 
+- aggregate the provenance graphs from a workflow into a provenance document. 
+
+
+## Librairies to explore or manipulate graphs
+- [RDFLib](https://github.com/RDFLib/rdflib)
+- [prov](https://github.com/trungdong/prov)
+- [OntoSpy](https://github.com/lambdamusic/Ontospy)
