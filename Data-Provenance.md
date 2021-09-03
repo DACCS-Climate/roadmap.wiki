@@ -103,3 +103,13 @@ These are the very vague steps that I think are required to build a provenance t
 - [prov](https://github.com/trungdong/prov)
 - [OntoSpy](https://github.com/lambdamusic/Ontospy)
 - [OWLReady2](https://owlready2.readthedocs.io/en/v0.32/)
+- [NetworkX](https://networkx.org/)
+
+# Experience so far
+Tried to track provenance in cf-xarray with prov and rdflib. prov offers a pythonic interface to PROV statements, but I'm struggling to understand how to weave the METACLIP ontology into it. 
+
+RDFLib more closely resembles igraph, the R library used in metaclipR, so that makes the translation easier. 
+
+NetworkX looks like a more generic framework for a larger variety of graphs. 
+
+See https://github.com/xarray-contrib/cf-xarray/issues/228 for discussions and PRs. 
